@@ -7,6 +7,8 @@ import {
   Compass, 
   Eye, 
   Filter, 
+  Folder,
+  FolderOpen,
   Heart, 
   Maximize2, 
   Share2, 
@@ -23,7 +25,7 @@ import {
 import { Reveal } from "@/components/Reveal";
 import { gallery, type GalleryPhoto } from "@/lib/siteData";
 
-type CategoryFilter = "All" | "Architecture" | "Night Vibes" | "Food & Dining" | "Zen & Nature" | "Recreation";
+type CategoryFilter = "All" | "Amphitheater" | "Food Court" | "Walk" | "Decor" | "Others";
 type ViewMode = "curated" | "masonry" | "filmstrip";
 
 export default function GalleryPage() {
@@ -95,11 +97,11 @@ export default function GalleryPage() {
 
   const categories: { label: CategoryFilter; count: number }[] = [
     { label: "All", count: gallery.length },
-    { label: "Architecture", count: gallery.filter((p) => p.category === "Architecture").length },
-    { label: "Night Vibes", count: gallery.filter((p) => p.category === "Night Vibes").length },
-    { label: "Food & Dining", count: gallery.filter((p) => p.category === "Food & Dining").length },
-    { label: "Zen & Nature", count: gallery.filter((p) => p.category === "Zen & Nature").length },
-    { label: "Recreation", count: gallery.filter((p) => p.category === "Recreation").length },
+    { label: "Amphitheater", count: gallery.filter((p) => p.category === "Amphitheater").length },
+    { label: "Food Court", count: gallery.filter((p) => p.category === "Food Court").length },
+    { label: "Walk", count: gallery.filter((p) => p.category === "Walk").length },
+    { label: "Decor", count: gallery.filter((p) => p.category === "Decor").length },
+    { label: "Others", count: gallery.filter((p) => p.category === "Others").length },
   ];
 
   // Scroll filmstrip
@@ -264,20 +266,28 @@ export default function GalleryPage() {
       <section className="gallery-toolbar-section">
         <div className="container">
           <div className="gallery-toolbar">
-            {/* Category Filter Pills */}
+            {/* Folder-wise Category Filter Pills */}
             <div className="gallery-filter-pills" role="tablist">
-              {categories.map((cat) => (
-                <button
-                  key={cat.label}
-                  role="tab"
-                  aria-selected={selectedCategory === cat.label}
-                  className={`filter-pill ${selectedCategory === cat.label ? "is-active" : ""}`}
-                  onClick={() => setSelectedCategory(cat.label)}
-                >
-                  <span>{cat.label}</span>
-                  <span className="pill-count">{cat.count}</span>
-                </button>
-              ))}
+              {categories.map((cat) => {
+                const isActive = selectedCategory === cat.label;
+                return (
+                  <button
+                    key={cat.label}
+                    role="tab"
+                    aria-selected={isActive}
+                    className={`filter-pill ${isActive ? "is-active" : ""}`}
+                    onClick={() => setSelectedCategory(cat.label)}
+                  >
+                    {isActive ? (
+                      <FolderOpen size={14} className="filter-folder-icon" />
+                    ) : (
+                      <Folder size={14} className="filter-folder-icon" />
+                    )}
+                    <span>{cat.label}</span>
+                    <span className="pill-count">{cat.count}</span>
+                  </button>
+                );
+              })}
             </div>
 
             {/* View Mode Toggle */}

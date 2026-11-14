@@ -144,7 +144,7 @@ export const events: EventItem[] = [
     time: "7:00 PM - 10:00 PM",
     tag: "Live Music",
     location: "Main Stage Area",
-    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03700.JPG?tr=w-1200,q-80",
+    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Amp%202.jpg",
     description: "Start your weekend right with live acoustic performances from local artists. Grab a drink and your favorite food, and enjoy the vibe."
   },
   {
@@ -153,7 +153,7 @@ export const events: EventItem[] = [
     time: "8:00 PM Onwards",
     tag: "Sports Screening",
     location: "The Alley Courtyard",
-    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03695.JPG?tr=w-1200,q-80",
+    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Amp%205.png",
     description: "Watch the biggest football and cricket matches live on our massive screens. The energy is electric!"
   },
   {
@@ -162,7 +162,7 @@ export const events: EventItem[] = [
     time: "5:00 PM - 11:00 PM",
     tag: "Gaming & Fun",
     location: "Arcade Zone",
-    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03681.JPG?tr=w-1200,q-80",
+    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03685.JPG?tr=orig-true",
     description: "Challenge your friends to classic retro games. High scores of the night win free desserts from participating brands!"
   }
 ];
@@ -179,7 +179,7 @@ export interface GalleryPhoto {
   alt: string;
   title: string;
   tag: string;
-  category: "Architecture" | "Night Vibes" | "Food & Dining" | "Zen & Nature" | "Recreation";
+  category: "Amphitheater" | "Food Court" | "Walk" | "Decor" | "Others";
   location: string;
   timeOfDay: string;
   tall?: boolean;
@@ -189,229 +189,392 @@ export interface GalleryPhoto {
 }
 
 export const gallery: GalleryPhoto[] = [
+  // ===================== AMPHITHEATER =====================
   {
-    id: "entrance-neon",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03727.JPG?tr=w-1200,q-80",
-    alt: "F3 Alley illuminated neon entrance at night",
-    title: "The Neon Gateway",
-    tag: "The Entrance",
-    category: "Architecture",
-    location: "Main Street Entrance · Ground Level",
-    timeOfDay: "20:45 · Twilight",
+    id: "amp-1",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Amp%201.jpg",
+    alt: "F3 Alley Amphitheater stepped arena",
+    title: "The Grand Amphitheater",
+    tag: "Amphitheater",
+    category: "Amphitheater",
+    location: "Open-Air Deck · Level 1",
+    timeOfDay: "Evening Vibe",
     tall: false,
     wide: true,
-    caption: "The glowing architectural gateway welcoming night travelers into the Alley with warm neon accents.",
-    likes: 42
+    caption: "Multi-tiered stadium seating built for live concerts, match screenings, and vibrant community nights.",
+    likes: 64
   },
   {
-    id: "light-portal",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03701.JPG?tr=w-1200,q-80",
-    alt: "Glowing light portal corridor lined with vertical gardens",
-    title: "The Luminous Portal",
-    tag: "The Walkway",
-    category: "Architecture",
-    location: "Central Walkway · West Wing",
-    timeOfDay: "21:15 · Night",
+    id: "amp-2",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Amp%202.jpg",
+    alt: "Amphitheater view towards stage and seating tiers",
+    title: "Stage & Tiered Seating",
+    tag: "Stage View",
+    category: "Amphitheater",
+    location: "Culture Deck · Central Stage",
+    timeOfDay: "Golden Hour",
     tall: true,
     wide: false,
-    caption: "Symmetrical light arches flanked by hanging flora, creating a mesmerizing transition between spaces.",
-    likes: 67
-  },
-  {
-    id: "amphitheatre-screen",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03697.JPG?tr=w-1200,q-80",
-    alt: "Stepped open-air amphitheatre with giant cinema LED screen",
-    title: "Amphitheatre & Giant LED",
-    tag: "Amphitheatre",
-    category: "Night Vibes",
-    location: "Open-Air Culture Deck",
-    timeOfDay: "20:00 · Evening",
-    tall: false,
-    wide: true,
-    caption: "Stepped stadium seating beneath a tensile pavilion, hosting live sports screenings, screenings, and acoustic sets.",
+    caption: "Panoramic vantage point looking across the amphitheater tiers under Bengaluru's pleasant evening breeze.",
     likes: 58
   },
   {
-    id: "zen-courtyard",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03686.JPG?tr=w-1200,q-80",
-    alt: "Golden Buddha sculpture in serene Zen courtyard",
-    title: "Serene Zen Courtyard",
-    tag: "Zen Courtyard",
-    category: "Zen & Nature",
-    location: "Inner Sanctuary · Courtyard",
-    timeOfDay: "18:30 · Sunset",
-    tall: true,
-    wide: false,
-    caption: "A meditative golden centerpiece set against natural slate textures and backlit foliage, offering calm amidst the energy.",
-    likes: 53
-  },
-  {
-    id: "food-street",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03708.JPG?tr=w-1200,q-80",
-    alt: "Vibrant evening food court and artisan dining hall",
-    title: "The Food Street Promenade",
-    tag: "Food Street",
-    category: "Food & Dining",
-    location: "Food Court · Level 1 & 2",
-    timeOfDay: "20:30 · Dinner Rush",
-    tall: false,
-    wide: false,
-    caption: "Lively stalls serving fresh regional flavors, artisanal coffees, and street-style bites until late night.",
-    likes: 81
-  },
-  {
-    id: "play-zone",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03707.JPG?tr=w-1200,q-80",
-    alt: "Children's playground and colorful adventure slides",
-    title: "Soft Play Adventure Zone",
-    tag: "Play Zone",
-    category: "Recreation",
-    location: "Recreation Wing · Level 1",
-    timeOfDay: "17:15 · Afternoon",
-    tall: true,
-    wide: false,
-    caption: "A safe, multi-tiered soft play adventure castle designed for energetic kids and carefree family afternoons.",
-    likes: 38
-  },
-  {
-    id: "architecture-atrium",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03726.JPG?tr=w-1200,q-80",
-    alt: "Multi-level atrium architecture and mezzanine bridges",
-    title: "Grand Atrium Architecture",
+    id: "amp-3",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Amp%203.jpg",
+    alt: "Amphitheater architectural canopy structure",
+    title: "Canopy & Acoustic Architecture",
     tag: "Architecture",
-    category: "Architecture",
-    location: "Main Atrium & Bridges",
-    timeOfDay: "21:30 · Night",
+    category: "Amphitheater",
+    location: "Amphitheater Pavilion",
+    timeOfDay: "Twilight",
     tall: false,
     wide: true,
-    caption: "Industrial elegance with soaring ceilings, exposed steel beams, and warm timber railings connecting multiple dining decks.",
-    likes: 74
+    caption: "Tensile acoustic canopy framing the amphitheater space for both sunny afternoons and starry night shows.",
+    likes: 72
   },
   {
-    id: "waterfall-wall",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03704.JPG?tr=w-1200,q-80",
-    alt: "Illuminated rock waterfall and tranquil garden water feature",
-    title: "Rock Waterfall & Flora",
-    tag: "Waterfall Wall",
-    category: "Zen & Nature",
-    location: "Water Garden Terrace",
-    timeOfDay: "19:45 · Dusk",
-    tall: true,
+    id: "amp-4",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Amp%204.jpg",
+    alt: "Casual terraced seating on amphitheater steps",
+    title: "Terraced Gathering Steps",
+    tag: "Community",
+    category: "Amphitheater",
+    location: "Lower Amphitheater Deck",
+    timeOfDay: "Dusk",
+    tall: false,
     wide: false,
-    caption: "Cascading rock waters lit with amber illumination, filling the courtyard with peaceful acoustic echoes.",
+    caption: "Informal terraced steps where friends lounge, share street bites, and enjoy the ambient vibe.",
     likes: 49
   },
   {
-    id: "event-terrace",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03678.JPG?tr=w-1200,q-80",
-    alt: "Canopied rooftop terrace open space for celebrations",
-    title: "Canopied Event Terrace",
-    tag: "Event Terrace",
-    category: "Night Vibes",
-    location: "Verdant Hall · Level 2",
-    timeOfDay: "19:00 · Evening",
-    tall: false,
-    wide: true,
-    caption: "Expansive high-ceiling terrace equipped with custom acoustic drapery for private parties and community galas.",
-    likes: 62
-  },
-  {
-    id: "movie-nights",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03695.JPG?tr=w-1200,q-80",
-    alt: "Open-air movie screening under tensile canopy",
-    title: "Moonlit Cinema Evenings",
-    tag: "Movie Nights",
-    category: "Night Vibes",
-    location: "Outdoor Cinema Amphitheatre",
-    timeOfDay: "21:00 · Late Show",
-    tall: false,
-    wide: false,
-    caption: "Watching cinematic classics under the Bengaluru night sky with fresh snacks and communal warmth.",
-    likes: 93
-  },
-  {
-    id: "green-canopy",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03693.JPG?tr=w-1200,q-80",
-    alt: "Botanical green walkway with warm lighting columns",
-    title: "The Botanical Canopy",
-    tag: "Green Canopy",
-    category: "Zen & Nature",
-    location: "East Garden Promenade",
-    timeOfDay: "19:15 · Blue Hour",
+    id: "amp-5",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Amp%205.png",
+    alt: "Amphitheater illuminated under nighttime lights",
+    title: "Night Screenings & Glow",
+    tag: "Night Lights",
+    category: "Amphitheater",
+    location: "Amphitheater Arena",
+    timeOfDay: "Night",
     tall: true,
     wide: false,
-    caption: "Lush tropical creepers weaving along architectural steel, illuminated by ambient warm lanterns.",
-    likes: 56
+    caption: "Warm illumination lighting up the amphitheater tiers during lively sports matches and outdoor cinema.",
+    likes: 83
   },
+
+  // ===================== FOOD COURT =====================
   {
-    id: "the-community",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03650.JPG?tr=w-1200,q-80",
-    alt: "Friends sharing food and memorable moments",
-    title: "Shared Table Stories",
-    tag: "The Community",
-    category: "Food & Dining",
-    location: "Communal Long Tables",
-    timeOfDay: "20:15 · Evening",
+    id: "area-1",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area1.jpg?tr=orig-true",
+    alt: "Vibrant food court dining avenue",
+    title: "Food Court Promenade",
+    tag: "Food Court",
+    category: "Food Court",
+    location: "Main Food Court · Ground Floor",
+    timeOfDay: "Lunch & Dinner",
     tall: false,
     wide: true,
-    caption: "Long communal tables that transform strangers into friends over artisan pizzas, dim sums, and dessert.",
-    likes: 88
+    caption: "A lively food hall promenade lined with confirmed regional and global street food favorites.",
+    likes: 91
   },
   {
-    id: "cue-sports-lounge",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03688.JPG?tr=w-1200,q-80",
-    alt: "Championship pool and snooker tables in lounge",
-    title: "Cue Sports & Pool Lounge",
-    tag: "Pool Lounge",
-    category: "Recreation",
-    location: "Snooker Deck · Level 1",
-    timeOfDay: "22:00 · Late Hours",
+    id: "area-2",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area2.jpg?tr=orig-true",
+    alt: "Open-concept dining deck and food hall",
+    title: "Central Dining Hall",
+    tag: "Dining Deck",
+    category: "Food Court",
+    location: "Food Court Pavilion",
+    timeOfDay: "Dinner Rush",
     tall: false,
     wide: false,
-    caption: "Tournament-grade green baize tables, cue racks, and ambient overhead pendant lights for casual play.",
-    likes: 65
+    caption: "Expansive communal seating designed for lingering meals, family dinners, and quick bites.",
+    likes: 76
   },
   {
-    id: "alfresco-dining",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03643.JPG?tr=w-1200,q-80",
-    alt: "Open-air alfresco dining with garden umbrellas",
-    title: "Alfresco Dining Deck",
-    tag: "Alfresco Deck",
-    category: "Food & Dining",
-    location: "North Garden Terrace",
-    timeOfDay: "17:45 · Golden Hour",
+    id: "area-3",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area3.jpg?tr=orig-true",
+    alt: "Food stalls and culinary counters",
+    title: "Brand Counters & Flavours",
+    tag: "Culinary Line-up",
+    category: "Food Court",
+    location: "Food Court Avenue",
+    timeOfDay: "All Day",
+    tall: true,
+    wide: false,
+    caption: "A diverse collection of specialty counters serving dumplings, gourmet pizzas, wraps, and coffees.",
+    likes: 84
+  },
+  {
+    id: "area-4",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area4.png",
+    alt: "Courtyard outdoor dining tables",
+    title: "Alfresco Courtyard Dining",
+    tag: "Outdoor Dining",
+    category: "Food Court",
+    location: "Courtyard Deck",
+    timeOfDay: "Golden Hour",
     tall: false,
     wide: true,
-    caption: "Fresh Bangalore breeze, cozy wooden high-tops, and open skies for slow coffee and conversation.",
+    caption: "Open-air dining tables bathed in natural light, ideal for relaxing afternoons with friends.",
+    likes: 67
+  },
+  {
+    id: "area-5",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area5.png",
+    alt: "Mezzanine dining deck overview",
+    title: "Mezzanine Dining View",
+    tag: "Mezzanine Deck",
+    category: "Food Court",
+    location: "Level 1 Overlook",
+    timeOfDay: "Evening Lights",
+    tall: true,
+    wide: false,
+    caption: "Elevated dining terrace overlooking the active hubbub of the alley with sweeping views.",
+    likes: 59
+  },
+  {
+    id: "area-6",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area6.png",
+    alt: "Cozy corner dining and quick bite seating",
+    title: "Quick-Bite Nook",
+    tag: "Café Seating",
+    category: "Food Court",
+    location: "West Food Arcade",
+    timeOfDay: "Afternoon",
+    tall: false,
+    wide: false,
+    caption: "Cozy café tables designed for solo breaks, remote work, or quick artisanal desserts.",
+    likes: 52
+  },
+  {
+    id: "area-7",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area7.png",
+    alt: "Culinary promenade at dusk",
+    title: "Flavours Boulevard",
+    tag: "Street Food",
+    category: "Food Court",
+    location: "Food Court Promenade",
+    timeOfDay: "Twilight",
+    tall: true,
+    wide: false,
+    caption: "The evening comes alive as hot steam, fresh spices, and sweet aromas fill the promenade.",
+    likes: 77
+  },
+  {
+    id: "area-8",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area8.png",
+    alt: "Communal long tables in dining court",
+    title: "Long Table Dining",
+    tag: "Communal Hall",
+    category: "Food Court",
+    location: "Central Food Court",
+    timeOfDay: "Dinner Gathering",
+    tall: false,
+    wide: true,
+    caption: "Generously sized shared tables making it easy for large groups to order across multiple brands.",
+    likes: 68
+  },
+  {
+    id: "area-9",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area9.png",
+    alt: "Evening lights and vibrant dining crowd",
+    title: "Nightfall Dining Energy",
+    tag: "Night Scene",
+    category: "Food Court",
+    location: "Food Court Terrace",
+    timeOfDay: "Late Evening",
+    tall: false,
+    wide: false,
+    caption: "Buzzing evening crowds enjoying Bangalore's pleasant weather accompanied by delicious treats.",
+    likes: 89
+  },
+  {
+    id: "area-10",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area10.png",
+    alt: "Interactive food stations and counter fronts",
+    title: "Open Kitchen Counters",
+    tag: "Kitchens",
+    category: "Food Court",
+    location: "East Dining Wing",
+    timeOfDay: "Service Hours",
+    tall: true,
+    wide: false,
+    caption: "Live counters offering transparent views of artisanal food prep and handcrafted beverages.",
+    likes: 62
+  },
+
+  // ===================== WALK =====================
+  {
+    id: "walk-1",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/walk%201.jpg",
+    alt: "Illuminated promenade walkway through the alley",
+    title: "The Main Walkway",
+    tag: "Promenade",
+    category: "Walk",
+    location: "Central Promenade",
+    timeOfDay: "Twilight Walk",
+    tall: true,
+    wide: false,
+    caption: "Lushly lit pathway guiding visitors between the food court, amphitheater, and recreation decks.",
     likes: 71
   },
   {
-    id: "arcade-arena",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03685.JPG?tr=w-1200,q-80",
-    alt: "Arcade gaming machines glowing with neon lights",
-    title: "Arcade Lights & Gaming",
-    tag: "Arcade Arena",
-    category: "Recreation",
-    location: "F3 Gaming Den",
-    timeOfDay: "21:45 · High Energy",
-    tall: true,
-    wide: false,
-    caption: "Nostalgic neon racing rigs, basketball hoops, and modern claw machines buzzing with friendly competition.",
-    likes: 79
-  },
-  {
-    id: "nightfall-alley",
-    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03652.JPG?tr=w-1200,q-80",
-    alt: "Vibrant night gathering across the illuminated alley",
-    title: "Nightfall in the Alley",
-    tag: "Alley Nights",
-    category: "Night Vibes",
-    location: "Central Courtyard Deck",
-    timeOfDay: "22:30 · Midnight Vibe",
+    id: "walk-2",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/walk%202.png",
+    alt: "Garden walkway with lush botanical borders",
+    title: "The Garden Pathway",
+    tag: "Garden Path",
+    category: "Walk",
+    location: "Green Courtyard Trail",
+    timeOfDay: "Evening Breeze",
     tall: false,
     wide: true,
-    caption: "When the city slows down, F3 Alley lights up — laughter, warm coffee, and unforgettable memories.",
-    likes: 95
+    caption: "A serene garden walk flanked by native greenery and subtle amber foot-lights.",
+    likes: 65
+  },
+
+  // ===================== DECOR =====================
+  {
+    id: "decor-1",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/1.png",
+    alt: "Custom artistic decor installation",
+    title: "Artistic Design Installation",
+    tag: "Installations",
+    category: "Decor",
+    location: "Central Atrium",
+    timeOfDay: "Evening Ambience",
+    tall: false,
+    wide: false,
+    caption: "Signature visual features blending industrial metalwork with warm, playful lighting.",
+    likes: 58
+  },
+  {
+    id: "decor-2-jpg",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/2.jpg?tr=orig-true",
+    alt: "Warm decorative pendant lighting",
+    title: "Amber Glow Lighting",
+    tag: "Lighting",
+    category: "Decor",
+    location: "Lounge Deck",
+    timeOfDay: "Night Atmosphere",
+    tall: false,
+    wide: true,
+    caption: "Suspended luminaires casting a cozy, golden warmth over the intimate seating corners.",
+    likes: 63
+  },
+  {
+    id: "decor-2-png",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/2.png",
+    alt: "Textured wall finishes and architectural decor",
+    title: "Architectural Textures",
+    tag: "Textures",
+    category: "Decor",
+    location: "Indoor Mezzanine",
+    timeOfDay: "Afternoon Light",
+    tall: true,
+    wide: false,
+    caption: "Subtle tactile textures, wood slat accents, and clean structural geometries.",
+    likes: 47
+  },
+  {
+    id: "decor-3",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/3.png",
+    alt: "Hanging botanical greenery decor",
+    title: "Botanical Plant Accents",
+    tag: "Botanical",
+    category: "Decor",
+    location: "Courtyard Pergola",
+    timeOfDay: "Golden Hour",
+    tall: false,
+    wide: false,
+    caption: "Hanging ferns and climbing vines bringing nature straight into urban architecture.",
+    likes: 69
+  },
+  {
+    id: "decor-4",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/4.png",
+    alt: "Cozy interior decor corner",
+    title: "The Lounge Corner",
+    tag: "Interior",
+    category: "Decor",
+    location: "Verdant Nook",
+    timeOfDay: "Evening",
+    tall: true,
+    wide: false,
+    caption: "A welcoming pocket with cozy seats and ambient lighting made for slowing down.",
+    likes: 54
+  },
+  {
+    id: "decor-dsc3680",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03680.JPG?tr=orig-true",
+    alt: "Terrace seating with stylish ambient decor",
+    title: "Terrace Lounge Ambiance",
+    tag: "Terrace Decor",
+    category: "Decor",
+    location: "Upper Terrace Deck",
+    timeOfDay: "Evening Lights",
+    tall: false,
+    wide: true,
+    caption: "Chic terrace furniture under amber festoon lights with a panoramic open view.",
+    likes: 73
+  },
+  {
+    id: "decor-dsc3685",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03685.JPG?tr=orig-true",
+    alt: "Neon signage and arcade gaming decor",
+    title: "Neon Signs & Arcade Energy",
+    tag: "Neon Decor",
+    category: "Decor",
+    location: "Arcade Arena",
+    timeOfDay: "Night Buzz",
+    tall: true,
+    wide: false,
+    caption: "Electric neon glows and retro arcade lights setting the mood for friendly games and late nights.",
+    likes: 88
+  },
+  {
+    id: "decor-dsc3692",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03692.JPG?tr=orig-true",
+    alt: "Slate stone fountain and zen decor feature",
+    title: "Zen Slate & Flora Feature",
+    tag: "Zen Decor",
+    category: "Decor",
+    location: "Inner Sanctuary",
+    timeOfDay: "Sunset Calm",
+    tall: false,
+    wide: false,
+    caption: "Slate stone masonry and illuminated focal decor providing a tranquil retreat inside the alley.",
+    likes: 56
+  },
+
+  // ===================== OTHERS =====================
+  {
+    id: "outside",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/outside.png",
+    alt: "F3 Alley entrance gate and facade",
+    title: "Main Entrance & Facade",
+    tag: "Facade",
+    category: "Others",
+    location: "Neeladri Road Entrance",
+    timeOfDay: "Exterior View",
+    tall: false,
+    wide: true,
+    caption: "The front entrance and illuminated facade welcoming visitors off Neeladri Road into F3 Alley.",
+    likes: 92
+  },
+  {
+    id: "raw-dsc3645",
+    src: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03645.JPG?tr=orig-true",
+    alt: "Wide architectural overview of F3 Alley complex",
+    title: "The Multi-Level Arena",
+    tag: "Architecture",
+    category: "Others",
+    location: "Full Complex Overview",
+    timeOfDay: "Daylight",
+    tall: true,
+    wide: false,
+    caption: "Expansive multi-level perspective showing how dining, culture, and recreation seamlessly interlink.",
+    likes: 67
   }
 ];
 
@@ -461,7 +624,7 @@ export const amenities: Amenity[] = [
       "Safety arrangements",
       "Operating hours and access"
     ],
-    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03707.JPG?tr=w-1200,q-80"
+    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/2.jpg?tr=orig-true"
   },
   {
     id: "pool-table",
@@ -491,7 +654,7 @@ export const amenities: Amenity[] = [
       "Rental details & catering options",
       "Booking procedures"
     ],
-    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03678.JPG?tr=w-1200,q-80"
+    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area4.png"
   },
   {
     id: "convention-hall",
@@ -509,7 +672,7 @@ export const amenities: Amenity[] = [
       "Event packages",
       "Rental prices and catering options"
     ],
-    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03726.JPG?tr=w-1200,q-80"
+    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area2.jpg?tr=orig-true"
   },
   {
     id: "amphitheatre",
@@ -524,7 +687,7 @@ export const amenities: Amenity[] = [
       "Sound & lighting setup",
       "Event schedules"
     ],
-    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03697.JPG?tr=w-1200,q-80"
+    image: "https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Amp%201.jpg"
   }
 ];
 

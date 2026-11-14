@@ -6,11 +6,11 @@ import { CarouselRail } from "@/components/CarouselRail";
 import { FoodCourtExpansionBanner } from "@/components/FoodCourtExpansionBanner";
 import { brands, events, facilities, gallery, offers, venueAddress, venueAddressShort, venueHours, amenities, foodCourtInfo } from "@/lib/siteData";
 
-function SectionMarker({ number, label, light = false }: { number: string; label: string; light?: boolean }) {
+function SectionMarker({ label, light = false }: { label: string; light?: boolean }) {
   return (
     <div className={`section-marker ${light ? "section-marker-light" : ""}`}>
-      <span>{number}</span>
-      <span>{label}</span>
+      <span className="section-marker-dot" aria-hidden="true" />
+      <span className="section-marker-label">{label}</span>
     </div>
   );
 }
@@ -181,7 +181,7 @@ export default function Home() {
       <section className="intro-section section-padding" id="discover">
         <div className="container">
           <div className="intro-grid">
-            <Reveal mask><div className="intro-side"><SectionMarker number="01" label="The Alley" /><div className="intro-side-facts"><div><b>{brands.length}</b><span>CONFIRMED BRANDS</span></div><div><b>01</b><span>FOOD DESTINATION</span></div><p>{venueAddressShort}</p></div></div></Reveal>
+            <Reveal mask><div className="intro-side"><SectionMarker label="The Alley" /><div className="intro-side-facts"><div><b>{brands.length}</b><span>CONFIRMED BRANDS</span></div><div><b>01</b><span>FOOD DESTINATION</span></div><p>{venueAddressShort}</p></div></div></Reveal>
             <Reveal delay={100} mask>
               <div className="intro-copy">
                 <p className="kicker">Not just a meal.</p>
@@ -192,15 +192,24 @@ export default function Home() {
             </Reveal>
             <Reveal delay={180} className="intro-image-wrap">
               <div className="image-frame intro-image">
-                <img src="https://ik.imagekit.io/7nsyhy1fv/F3/Photos/DSC03708.JPG?tr=w-1200,q-80" alt="Warmly lit food hall dining at F3 Alley" loading="lazy" />
+                <img src="https://ik.imagekit.io/7nsyhy1fv/F3/Photos/edited/Area1.jpg?tr=orig-true" alt="Warmly lit food hall dining at F3 Alley" loading="lazy" />
                 <span className="image-caption">Inside the feeling</span>
               </div>
             </Reveal>
           </div>
           <div className="signal-row">
-            <div><span className="signal-number">01</span><span>PLACE TO EAT</span></div>
-            <div><span className="signal-number">02</span><span>PLACE TO MEET</span></div>
-            <div><span className="signal-number">03</span><span>PLACE TO STAY</span></div>
+            <div className="signal-item">
+              <span className="signal-dot" aria-hidden="true" />
+              <span className="signal-text">FUN</span>
+            </div>
+            <div className="signal-item">
+              <span className="signal-dot" aria-hidden="true" />
+              <span className="signal-text">FOOD</span>
+            </div>
+            <div className="signal-item">
+              <span className="signal-dot" aria-hidden="true" />
+              <span className="signal-text">FROLIC</span>
+            </div>
           </div>
         </div>
       </section>
@@ -208,7 +217,7 @@ export default function Home() {
       <section className="day-section section-padding">
         <div className="container">
           <div className="day-intro">
-            <Reveal><SectionMarker number="01B" label="Choose your pace" /></Reveal>
+            <Reveal><SectionMarker label="Choose your pace" /></Reveal>
             <Reveal delay={100} mask><h2>There is no<br /><em>wrong way in.</em></h2></Reveal>
             <Reveal delay={160}><p>Drop by for fifteen minutes, make a slow afternoon of it, or let the evening take the scenic route.</p></Reveal>
           </div>
@@ -224,7 +233,7 @@ export default function Home() {
       <section className="amenities-section section-padding" id="amenities">
         <div className="container">
           <div className="section-head">
-            <Reveal><SectionMarker number="02" label="Amenity Details" /></Reveal>
+            <Reveal><SectionMarker label="Amenity Details" /></Reveal>
             <Reveal delay={100} mask><h2>Spaces to play.<br /><em>Room to gather.</em></h2></Reveal>
             <Reveal delay={160}><p>F3 Alley, Neeladri Nagar, Electronic City<br />Recreational spaces &amp; community amenities.</p></Reveal>
           </div>
@@ -240,7 +249,7 @@ export default function Home() {
 
       <section className="gallery-section section-padding" id="gallery">
         <div className="container">
-          <div className="gallery-top"><Reveal><SectionMarker number="03" label="Seen at F3" /></Reveal><Reveal delay={100} mask><h2>Keep<br /><em>looking.</em></h2></Reveal><Reveal delay={160}><p>Some nights<br />look better in motion.</p></Reveal></div>
+          <div className="gallery-top"><Reveal><SectionMarker label="Seen at F3" /></Reveal><Reveal delay={100} mask><h2>Keep<br /><em>looking.</em></h2></Reveal><Reveal delay={160}><p>Some nights<br />look better in motion.</p></Reveal></div>
         </div>
 
         {/* Horizontal film-strip gallery */}
@@ -295,7 +304,7 @@ export default function Home() {
       <section className="brands-section section-padding dark-section" id="brands-preview">
         <div className="container">
           <div className="section-head light-head">
-            <Reveal><SectionMarker number="04" label="Food Court & Brands" light /></Reveal>
+            <Reveal><SectionMarker label="Food Court & Brands" light /></Reveal>
             <Reveal delay={100} mask><h2>Discover the<br /><em>F3 Alley Food Court.</em></h2></Reveal>
             <Reveal delay={160}>
               <div className="food-court-header-note">
@@ -335,7 +344,7 @@ export default function Home() {
             <p className="poster-caption">The kind of night you talk about tomorrow.</p>
           </Reveal>
           <Reveal delay={140} className="experience-copy">
-            <SectionMarker number="05" label="Stay for the plot" light />
+            <SectionMarker label="Stay for the plot" light />
             <h2>Come for the<br /><em>food.</em><br />Stay for the <em>feeling.</em></h2>
             <p className="body-light">There is always another reason to stay: live music, pop-ups, big screen moments, tiny celebrations, and the table next to yours becoming your new favourite people.</p>
             <div className="facilities-list">{facilities.slice(0, 4).map((item, index) => <span key={item}><b>0{index + 1}</b>{item}</span>)}</div>
@@ -346,7 +355,7 @@ export default function Home() {
       <section className="offers-section section-padding" id="offers">
         <div className="container">
           <div className="section-head offers-head">
-            <Reveal><SectionMarker number="06" label="A little extra" /></Reveal>
+            <Reveal><SectionMarker label="A little extra" /></Reveal>
             <Reveal delay={100} mask><h2>Good things<br /><em>happening.</em></h2></Reveal>
             <Reveal delay={160}><p>Small reasons<br />to come back.</p></Reveal>
           </div>
@@ -359,7 +368,7 @@ export default function Home() {
       <section className="events-section section-padding dark-section" id="events">
         <div className="container">
           <div className="section-head light-head">
-            <Reveal><SectionMarker number="07" label="Put it in the diary" light /></Reveal>
+            <Reveal><SectionMarker label="Put it in the diary" light /></Reveal>
             <Reveal delay={100} mask><h2>Make plans<br /><em>worth keeping.</em></h2></Reveal>
             <Reveal delay={160}><p>There is always<br />something next.</p></Reveal>
           </div>
@@ -373,13 +382,13 @@ export default function Home() {
       <section className="visit-section">
         <div className="visit-image" aria-hidden="true" />
         <div className="visit-overlay" />
-        <div className="container visit-content"><Reveal mask><SectionMarker number="08" label="Your next stop" light /></Reveal><Reveal delay={100} mask><h2>Find<br /><em>F3 Alley.</em></h2></Reveal><Reveal delay={180}><div className="visit-details"><p><MapPin size={18} /> {venueAddress}</p><p><Clock3 size={18} /> {venueHours}</p><p><Instagram size={18} /> <a href="https://www.instagram.com/f3alley" target="_blank" rel="noreferrer" style={{ color: "inherit", textDecoration: "underline" }}>@f3alley</a></p></div><ArrowButton href="/contact" dark>Plan your visit</ArrowButton></Reveal></div>
+        <div className="container visit-content"><Reveal mask><SectionMarker label="Your next stop" light /></Reveal><Reveal delay={100} mask><h2>Find<br /><em>F3 Alley.</em></h2></Reveal><Reveal delay={180}><div className="visit-details"><p><MapPin size={18} /> {venueAddress}</p><p><Clock3 size={18} /> {venueHours}</p><p><Instagram size={18} /> <a href="https://www.instagram.com/f3alley" target="_blank" rel="noreferrer" style={{ color: "inherit", textDecoration: "underline" }}>@f3alley</a></p></div><ArrowButton href="/contact" dark>Plan your visit</ArrowButton></Reveal></div>
       </section>
 
       <section className="newsletter-section section-padding" id="contact">
         <div className="container newsletter-grid">
           <Reveal>
-            <SectionMarker number="09" label="Keep in touch" />
+            <SectionMarker label="Keep in touch" />
           </Reveal>
           <Reveal delay={100} mask>
             <h2>Good plans<br /><em>start here.</em></h2>

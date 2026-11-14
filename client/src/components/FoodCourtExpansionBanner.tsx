@@ -75,8 +75,10 @@ export function FoodCourtExpansionBanner({
         <aside className="f3-exp-sidebar">
           {/* Top marker */}
           <div className="f3-exp-side-top">
-            <span className="f3-exp-badge-num">00</span>
-            <span className="f3-exp-badge-label">MORE TO EXPLORE</span>
+            <span className="f3-exp-badge-tag">
+              <span className="f3-exp-badge-dot" aria-hidden="true" />
+              <span className="f3-exp-badge-label">MORE TO EXPLORE</span>
+            </span>
           </div>
 
           <div className="f3-exp-divider" />
